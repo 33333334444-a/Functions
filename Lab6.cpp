@@ -16,7 +16,7 @@ bool geometricMean(const vector<double>& arr, double& result) {
   if (count == 0) {
     return false;
   } else {
-    result = pow(product, 1.0 / count);
+    result = pow(product, 1.0 /  count);
     return true;
   }
 }

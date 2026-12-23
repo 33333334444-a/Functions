@@ -6,7 +6,6 @@ using namespace std;
 bool geometricMean(const vector<double>& arr, double& result) {
   int count = 0;
   double product = 1.0;
-
   for (double val : arr) {
     if (val > 0) {
       product *= val;
